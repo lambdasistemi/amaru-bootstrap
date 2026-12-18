@@ -36,11 +36,11 @@
     "amaru": {
       "flake": false,
       "locked": {
-        "lastModified": 1792318900,
-        "narHash": "sha256-x+2t6kcwCdNzbM7q+gC7bQC3JAINeNC0A8RIRSZ1SaY=",
+        "lastModified": 1797538542,
+        "narHash": "sha256-pU1Phv3VuBG9P/oM1V6xs1b3lzacz4BPbPBORKwkCmY=",
         "owner": "pragma-org",
         "repo": "amaru",
-        "rev": "ca9065a1ed1eb2cbdab4e46015b387877fbcc848",
+        "rev": "dd0b4b7d402e5427114216158b3067878317d57c",
         "type": "github"
       },
       "original": {
@@ -104,11 +104,11 @@
     "cardano-configurations": {
       "flake": false,
       "locked": {
-        "lastModified": 1791944750,
-        "narHash": "sha256-+OG7peCMnoRDsl9qa142ayGLuu8wrszXPNJekx/U/O8=",
+        "lastModified": 1797473749,
+        "narHash": "sha256-IXFke2asQobzxhnqfERIxrpt2ebWTjLvDaJZXhj7nvI=",
         "owner": "cardano-foundation",
         "repo": "cardano-configurations",
-        "rev": "16f0489218fe4c4605b24f28a9d5489f1ab808f2",
+        "rev": "e13b39c7c3100aa02281592e2410f157f4300486",
         "type": "github"
       },
       "original": {
