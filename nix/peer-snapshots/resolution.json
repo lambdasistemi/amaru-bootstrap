@@ -1,18 +1,18 @@
 {
-  "amaru_rev": "ca9065a1ed1eb2cbdab4e46015b387877fbcc848",
-  "amaru_committer_date_utc": "2026-10-18T10:21:40Z",
-  "configs_rev": "16f0489218fe4c4605b24f28a9d5489f1ab808f2",
-  "resolved_at_utc": "2026-10-19T04:33:25Z",
-  "query_url": "https://api.github.com/repos/cardano-foundation/cardano-configurations/commits?until=2026-10-18T10%3A21%3A40Z&per_page=1",
+  "amaru_rev": "768705e5ec9a06028a2d18e536b6f09737274d3c",
+  "amaru_committer_date_utc": "2026-12-30T11:00:37Z",
+  "configs_rev": "b332627c633605928d7174a6d43ee4cae2010a2b",
+  "resolved_at_utc": "2026-12-31T04:23:09Z",
+  "query_url": "https://api.github.com/repos/cardano-foundation/cardano-configurations/commits?until=2026-12-30T11%3A00%3A37Z&per_page=1",
   "snapshots": {
     "mainnet": {
-      "sha256": "b0503d91d162e9e6b52954d5271dd7fd325e68939c7df1b3828c5c303ca22b7a"
+      "sha256": "c7b89a1fb607fb91f8d05464557da6fc0a90ef6531cee158eb774b58b1346a80"
     },
     "preprod": {
-      "sha256": "fa3b636ef1e1c9f16a1d40ef9aa1486764321320d2db48f2605b571c7f4550b0"
+      "sha256": "fb74a73614335cd64bb9dbbd7444d3609caed48a283d70ab2b213604a33f2563"
     },
     "preview": {
-      "sha256": "3889208f2b205c81fa64849542d2d4bfd2ddfe68ee0f1895e78ab15ce7dcafdd"
+      "sha256": "7547c2055d4f5304e47b6d2ad3253df86287498a09b0df6d21475f29d90c1085"
     }
   }
 }
